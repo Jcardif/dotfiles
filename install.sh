@@ -99,6 +99,7 @@ brew install --cask nikitabobko/tap/aerospace
 
 # Install janky borders
 echo "📦 Installing janky borders..."
+brew tap FelixKratz/formulae
 brew install borders
 
 # Install Maccy
